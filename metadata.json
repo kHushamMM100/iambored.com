@@ -1,0 +1,10 @@
+{
+  "name": "Surat Vibe Check",
+  "description": "A tailored activity generator for Surat, considering real-time weather, time of day, and authentic local spots beyond just popular cafes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
